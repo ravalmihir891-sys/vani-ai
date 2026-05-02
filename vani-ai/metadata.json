@@ -1,0 +1,6 @@
+{
+  "name": "VANI AI",
+  "description": "A real-time, voice-to-video AI assistant with a witty, sassy, and playful persona named VANI, powered by Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["live_api", "audio_streaming"]
+}
